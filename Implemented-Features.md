@@ -1,0 +1,11 @@
+- User Management
+- Role Management
+- Menu Management
+- Application Management
+- File Resource Management
+- User Profile
+- OAuth Endpoints
+- International Support
+- Skin Support
+- Content Management System
+- Full Text Search
