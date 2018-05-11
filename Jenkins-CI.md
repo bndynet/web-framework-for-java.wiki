@@ -13,4 +13,6 @@
 
 1. Review **Jenkinsfile** file in root folder.
 
+1. Add **Webhook(http://yourserver/jenkins/github-webhook/)** to your GitHub repo.
+
 Note: Just master branch can be deployed to your specified destination path, others will be built after you push code.
